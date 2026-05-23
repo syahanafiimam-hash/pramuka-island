@@ -1,0 +1,59 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [[
+                    [106.600, -5.730],  
+                    [106.615, -5.730],
+                    [106.615, -5.742],
+                    [106.600, -5.742],
+                    [106.600, -5.730]  
+                ]]
+            },
+            "properties": {
+                "name": "Zona Dangkal A",
+                "depth_avg": 8,
+                "conditions": "good"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [[
+                    [106.615, -5.730],  
+                    [106.630, -5.730],
+                    [106.630, -5.742],
+                    [106.615, -5.742],
+                    [106.615, -5.730]  
+                ]]
+            },
+            "properties": {
+                "name": "Zona Sedang B",
+                "depth_avg": 17,
+                "conditions": "good"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [[
+                    [106.600, -5.742],  
+                    [106.630, -5.742],
+                    [106.630, -5.755],
+                    [106.600, -5.755],
+                    [106.600, -5.742]  
+                ]]
+            },
+            "properties": {
+                "name": "Palung Dalam C",
+                "depth_avg": 26,
+                "conditions": "warning"
+            }
+        }
+    ]
+}
