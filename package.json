@@ -22,6 +22,7 @@
         "aos": "^2.3.4",
         "axios": "^1.7.2",
         "date-fns": "^3.4.0",
+        "encoding": "^0.1.13",
         "framer-motion": "^12.39.0",
         "georaster": "^1.6.0",
         "georaster-layer-for-leaflet": "^4.1.2",
